@@ -1,4 +1,4 @@
 baseURL = 'https://qh89.github.io/'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'Fun Weekly Blog'
 theme = 'PaperMod'

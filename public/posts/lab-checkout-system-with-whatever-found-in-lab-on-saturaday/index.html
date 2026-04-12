@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>Lab Checkout System With Whatever Found in Lab on Saturaday | My New Hugo Project</title>
+<meta name="keywords" content="">
+<meta name="description" content="So yesterday I was talking with my teammate and he said I could try make a lab checkout system to help tracking who took the hard ware. It&rsquo;s pretty clear that we need a. a sheet to keep track of who have what now b. some sort of physical lock that at least give people some motivation to use the system.
+Anyway so I draw a diagram with relay and 12V solenoid lock and adapter and raspberrypi and bar code scanner, and it takes like 50 dollars probably. And my teammate said, you know what we don&rsquo;t have budget now, try be creative. I thought that would be a fun challenge for my Saturday, since I finished the homework early.">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.199042e659bc7245f5609d333d6c044eb554a0640849bb874e1dff8eb0f57209.css" integrity="sha256-GZBC5lm8ckX1YJ0zPWwETrVUoGQISbuHTh3/jrD1cgk=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+        @media (prefers-color-scheme: light) {
+            .list::-webkit-scrollbar-thumb {
+                border-color: var(--code-bg);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="nav">
+        <div class="logo">
+            <a href="http://localhost:1313/" accesskey="h" title="My New Hugo Project (Alt + H)">My New Hugo Project</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu">
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      Lab Checkout System With Whatever Found in Lab on Saturaday
+    </h1>
+    <div class="post-meta"><span title='2026-04-11 18:02:49 -0400 EDT'>April 11, 2026</span>
+
+</div>
+  </header> 
+  <div class="post-content"><p>So yesterday I was talking with my teammate and he said I could try make a lab checkout system to help tracking who took the hard ware. It&rsquo;s pretty clear that we need a. a sheet to keep track of who have what now b. some sort of physical lock that at least give people some motivation to use the system.</p>
+<p>Anyway so I draw a diagram with relay and 12V solenoid lock and adapter and raspberrypi and bar code scanner, and it takes like 50 dollars probably. And my teammate said, you know what we don&rsquo;t have budget now, try be creative. I thought that would be a fun challenge for my Saturday, since I finished the homework early.</p>
+<p>First thing is to find the servo and raspberrypi. It took me 20 minutes to go through all equipments in lab to find them. Then I searched up the current for all available servo and ended up with SG90 (9g) since it won&rsquo;t break the raspberrypi even reach to the maximum current. All the servo has jumper wire to provide energy and I don&rsquo;t really want to cut a USB wire and match the jumper wire with the cooper so as to connect to a external power source.</p>
+<p>Then I looked up online for the thing of a servo lock. Our box is a plastic latch box with a lid, so I need something that&rsquo;s like 90 degree lock. Found the one with least part and make sure I do not need to find extra spring or screw. I just used the link <a href="https://www.thingiverse.com/thing:4786394">https://www.thingiverse.com/thing:4786394</a> （ licensed under the Creative Commons - Attribution license. so I can cite the author and use it for just personal project purpose).</p>
+<p>Gladly we have bamboo for makerspace. They named machines under subway station in new york, the old fashioned way is that naming them after famous scientist (like Newton or Darwin) But I guess name of subways station appears more frequently than scientist on instagram. &ldquo;Clark Street&rdquo; and &ldquo;Times square - 42st&rdquo; are pretty good 3D printers.</p>
+<p>There was a little half open hole in the part, needed knife to cut out the support part.</p>
+<p>I took a little time to find out the right height of sticking the servo part on the side of box and the part on the lid.</p>
+<p>It took me a bit of time to find the micro sd card and configure the wifi because nyu wifi needs an account to login and raspberrypi just take the  password. So I used the lab network. The micro sd card I just find one that&rsquo;s not being used for now. Then I flashed it. The raspberrypi I used was not responding to my ping on the computer. I thought it was wifi issue so I configure to my phone&rsquo;s hot spot, still don&rsquo;t work. So I changed a raspberrypi and it worked, good. Now just wired the servo on pi.</p>
+<p>I tested which angle was &ldquo;locking&rdquo; (that&rsquo;s 90 in the program) and which angle is &ldquo;opening&rdquo;(that&rsquo;s 0 in the program) so I can place the lock in the right place.</p>
+<p>Then get a new project in google cloud because all of our documentation are in google cloud and it makes most sense that we can track the hardware on some google sheet in google drive as well. So I just get a server acccount, enable the google drive and google sheet APi, download credentials and send to raspberrypi. Then I just find a reference for flask in the past assignments (we did a course scheduler) and modified the code based on that. I make sure that if you choose return , you can&rsquo;t return a board that is not even borrowed. There was just one submit button for post, that took a little time. For the format of html I got some help from AI. It works fine, at least.</p>
+<p>here&rsquo;s the link of the video:
+(<a href="https://youtube.com/shorts/daACcGCY-UE?feature=share">https://youtube.com/shorts/daACcGCY-UE?feature=share</a>)</p>
+<p>By the way, after I send the demo, our teammates were like you know what we actually want less of a lock and more of an easy way to track inventory. Ha ha, need is changing, that&rsquo;s what we call real-world engineering. Either way, it was fun to build something. I guess it&rsquo;s more fun than watching youtube videos the whole day.</p>
+<p><strong>Bird of this week</strong></p>
+<p>bird of the week is&mdash;&mdash;</p>
+<p>house finch!</p>
+<p>There is a house finch that really likes to stay around the door of 1 metro tech and it&rsquo;s song is escpecially noticable somehow during the spring and fall. I took the photo with my phone when I go from the makerspace to the game lab.</p>
+<p><img alt="bird" loading="lazy" src="/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/house-finch.jpg"></p>
+<p>I&rsquo;ll take a better shot next time.</p>
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="http://localhost:1313/">My New Hugo Project</a></span> · 
+
+    <span>
+        Powered by
+        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
+        <path d="M12 6H0l6-6z" />
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var mybutton = document.getElementById("top-link");
+    window.onscroll = function () {
+        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
+            mybutton.style.visibility = "visible";
+            mybutton.style.opacity = "1";
+        } else {
+            mybutton.style.visibility = "hidden";
+            mybutton.style.opacity = "0";
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>

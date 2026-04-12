@@ -6,8 +6,16 @@
     <description>Recent content in Posts on My New Hugo Project</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 08 Apr 2026 21:54:10 -0400</lastBuildDate>
+    <lastBuildDate>Sat, 11 Apr 2026 18:02:49 -0400</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lab Checkout System With Whatever Found in Lab on Saturaday</title>
+      <link>http://localhost:1313/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/</link>
+      <pubDate>Sat, 11 Apr 2026 18:02:49 -0400</pubDate>
+      <guid>http://localhost:1313/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/</guid>
+      <description>&lt;p&gt;So yesterday I was talking with my teammate and he said I could try make a lab checkout system to help tracking who took the hard ware. It&amp;rsquo;s pretty clear that we need a. a sheet to keep track of who have what now b. some sort of physical lock that at least give people some motivation to use the system.&lt;/p&gt;
+&lt;p&gt;Anyway so I draw a diagram with relay and 12V solenoid lock and adapter and raspberrypi and bar code scanner, and it takes like 50 dollars probably. And my teammate said, you know what we don&amp;rsquo;t have budget now, try be creative. I thought that would be a fun challenge for my Saturday, since I finished the homework early.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>First Post</title>
       <link>http://localhost:1313/posts/first-post/</link>
@@ -15,9 +23,10 @@
       <guid>http://localhost:1313/posts/first-post/</guid>
       <description>&lt;p&gt;&lt;strong&gt;First post of the blog&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;The purpose of the blog is to share what I do every week and motivate myself to actually make some progress. Hopefully I&amp;rsquo;ll remember to continue to write. And hopefully I can write better as I go. Finger crossed.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bird of this week&lt;/strong&gt;
-All the post will be attached with a cute bird photo. The cute bird photo of this one is&amp;hellip;&lt;/p&gt;
-&lt;p&gt;cedar waxwing! a very social bird with a cute eye cap!&lt;/p&gt;</description>
+&lt;p&gt;&lt;strong&gt;Bird of this week&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;All the post will be attached with a cute bird photo. The cute bird photo of this one is&amp;hellip;
+&lt;strong&gt;cedar waxwing!&lt;/strong&gt;
+a very social bird with a cute eye cap!&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
