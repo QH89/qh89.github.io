@@ -25,12 +25,14 @@
             "id": "e02d6af6919a8182",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday/house-finch.jpg"
+                "file": "content/posts/ESPS3/index.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "house-finch"
+              "icon": "lucide-file",
+              "title": "index"
             }
           }
         ],
@@ -200,11 +202,16 @@
   "lastOpenFiles": [
     "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday/index.md",
     "content/posts/first-post/index.md",
+    "content/posts/ESPS3/index.md",
+    "content/posts/ESPS3/hooded_warbler.jpg",
+    "public/posts/esps3/index.html",
+    "public/posts/esps3/hooded_warbler.jpg",
+    "public/posts/esps3",
+    "content/posts/first-post/cedar_waxwing.jpg",
+    "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday/house-finch.jpg",
     "public/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/index.html",
     "public/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/house-finch.jpg",
     "public/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday",
-    "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday/house-finch.jpg",
-    "content/posts/first-post/cedar_waxwing.jpg",
     "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday",
     "content/posts/Junk parts to lab check out system demo on Saturday/index.md",
     "content/posts/Junk parts to lab check out system demo on Saturday",
@@ -213,8 +220,6 @@
     "public/posts/page/1/index.html",
     "public/assets/css/stylesheet.199042e659bc7245f5609d333d6c044eb554a0640849bb874e1dff8eb0f57209.css",
     "public/posts/page/1",
-    "public/posts/first-post/index.html",
-    "public/page/1/index.html",
     "public/cedar_waxwing.jpg"
   ]
 }

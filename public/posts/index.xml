@@ -1,13 +1,24 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Posts on My New Hugo Project</title>
+    <title>Posts on Fun Weekly Blog</title>
     <link>http://localhost:1313/posts/</link>
-    <description>Recent content in Posts on My New Hugo Project</description>
+    <description>Recent content in Posts on Fun Weekly Blog</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Sat, 11 Apr 2026 18:02:49 -0400</lastBuildDate>
+    <lastBuildDate>Wed, 22 Apr 2026 21:47:03 -0400</lastBuildDate>
     <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ESPS3</title>
+      <link>http://localhost:1313/posts/esps3/</link>
+      <pubDate>Wed, 22 Apr 2026 21:47:03 -0400</pubDate>
+      <guid>http://localhost:1313/posts/esps3/</guid>
+      <description>&lt;p&gt;I totally forgot to update the blog.&lt;/p&gt;
+&lt;p&gt;Last weekend I talked with my friend who is doing bio research about what device they are using for monitoring wildlife sounds. I found that the most commonly used device was AudioMoth, and what could make it better is to
+a. make it to separate the sound of birds from the background noise of new york city and
+b. make it transfer data via wifi since it&amp;rsquo;s currently using a SD card.
+So, I figure it&amp;rsquo;s gonna be a nice project idea.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Lab Checkout System With Whatever Found in Lab on Saturaday</title>
       <link>http://localhost:1313/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/</link>

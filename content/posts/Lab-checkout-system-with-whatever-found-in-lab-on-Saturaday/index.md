@@ -22,7 +22,7 @@ It took me a bit of time to find the micro sd card and configure the wifi becaus
 
 I tested which angle was "locking" (that's 90 in the program) and which angle is "opening"(that's 0 in the program) so I can place the lock in the right place.
 
-Then get a new project in google cloud because all of our documentation are in google cloud and it makes most sense that we can track the hardware on some google sheet in google drive as well. So I just get a server acccount, enable the google drive and google sheet APi, download credentials and send to raspberrypi. Then I just find a reference for flask in the past assignments (we did a course scheduler) and modified the code based on that. I make sure that if you choose return , you can't return a board that is not even borrowed. There was just one submit button for post, that took a little time. For the format of html I got some help from AI. It works fine, at least. 
+Then get a new project in google cloud because all of our documentation are in google cloud and it makes most sense that we can track the hardware on some google sheet in google drive as well. So I just get a server account, enable the google drive and google sheet APi, download credentials and send to Raspberrypi. Then I just find a reference for flask in the past assignments (we did a course scheduler) and modified the code based on that. I make sure that if you choose return , you can't return a board that is not even borrowed. There was just one submit button for post, that took a little time. For the format of html I got some help from AI. It works fine, at least. 
 
 here's the link of the video:
 (https://youtube.com/shorts/daACcGCY-UE?feature=share)
@@ -35,7 +35,7 @@ bird of the week is------
 
 house finch!
 
-There is a house finch that really likes to stay around the door of 1 metro tech and it's song is escpecially noticable somehow during the spring and fall. I took the photo with my phone when I go from the makerspace to the game lab.
+There is a house finch that really likes to stay around the door of 1 metro tech and its song is especially noticeable somehow during the spring and fall. I took the photo with my phone when I go from the makerspace to the game lab.
 
 ![bird](house-finch.jpg)
 
