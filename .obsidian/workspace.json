@@ -13,30 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/first-post/index.md",
+                "file": "content/projects/comprankle.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "e02d6af6919a8182",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/posts/ESPS3/index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
+              "title": "comprankle"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -198,28 +183,42 @@
       "bases:新建数据库": false
     }
   },
-  "active": "e02d6af6919a8182",
+  "active": "d8972f24401f138a",
   "lastOpenFiles": [
+    "content/projects/project-pie.md",
+    "content/projects/seven-segment-gesture-lock/index.md",
+    "content/projects/comprankle.md",
+    "content/projects/soft-robotics-pneumatic-control.md",
+    "content/projects/robomaster-supercapacitor.md",
     "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday/index.md",
+    "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday/house-finch.jpg",
     "content/posts/first-post/index.md",
+    "public/projects/seven-segment-gesture-lock/UserManual.jpg",
+    "content/projects/seven-segment-gesture-lock/UserManual.jpg",
+    "public/projects/seven-segment-gesture-lock/seven-segment-gesture-lock/index.html",
+    "public/projects/seven-segment-gesture-lock/seven-segment-gesture-lock",
+    "content/projects/seven-segment-gesture-lock/seven-segment-gesture-lock.md",
+    "content/projects/seven-segment-gesture-lock",
+    "content/projects/drone-flight-controller/index.md",
+    "public/projects/drone-flight-controller/PCBdoc.jpg",
+    "content/projects/drone-flight-controller/PCBdoc.jpg",
+    "public/projects/drone-flight-controller/drone-flight-controller/index.html",
+    "public/projects/drone-flight-controller/drone-flight-controller",
+    "public/projects/PCBdoc.jpg",
+    "content/projects/drone-flight-controller.md",
+    "content/projects/drone-flight-controller/drone-flight-controller.md",
+    "content/projects/drone-flight-controller",
+    "content/projects/PCBdoc.jpg",
+    "public/LOCK_USER_MANUAL.pdf",
+    "static/LOCK_USER_MANUAL.pdf",
+    "public/PCBdoc.pdf",
+    "static/PCBdoc.pdf",
+    "content/projects/seven-segment-gesture-lock.md",
+    "content/projects/_index.md",
     "content/posts/ESPS3/index.md",
     "content/posts/ESPS3/hooded_warbler.jpg",
-    "public/posts/esps3/index.html",
     "public/posts/esps3/hooded_warbler.jpg",
-    "public/posts/esps3",
     "content/posts/first-post/cedar_waxwing.jpg",
-    "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday/house-finch.jpg",
-    "public/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/index.html",
-    "public/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/house-finch.jpg",
-    "public/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday",
-    "content/posts/Lab-checkout-system-with-whatever-found-in-lab-on-Saturaday",
-    "content/posts/Junk parts to lab check out system demo on Saturday/index.md",
-    "content/posts/Junk parts to lab check out system demo on Saturday",
-    "public/posts/first-post/cedar_waxwing.jpg",
-    "content/posts/first-post",
-    "public/posts/page/1/index.html",
-    "public/assets/css/stylesheet.199042e659bc7245f5609d333d6c044eb554a0640849bb874e1dff8eb0f57209.css",
-    "public/posts/page/1",
-    "public/cedar_waxwing.jpg"
+    "content/posts/Junk parts to lab check out system demo on Saturday/index.md"
   ]
 }

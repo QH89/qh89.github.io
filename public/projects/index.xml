@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Projects on Hui Qiao — Portfolio</title>
+    <link>http://localhost:1313/projects/</link>
+    <description>Recent content in Projects on Hui Qiao — Portfolio</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 05 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Custom Drone Flight Controller PCB</title>
+      <link>http://localhost:1313/projects/drone-flight-controller/</link>
+      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/drone-flight-controller/</guid>
+      <description>Designed a custom 4-layer flight controller PCB around the STM32F405, covering IMU routing, ESC headers, power regulation, and DFM review.</description>
+    </item>
+    <item>
+      <title>Seven-Segment Gesture Lock</title>
+      <link>http://localhost:1313/projects/seven-segment-gesture-lock/</link>
+      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/seven-segment-gesture-lock/</guid>
+      <description>Built a gesture-based combination lock using an LIS3DH accelerometer over SPI, with a seven-segment display for feedback and a custom gesture recognition algorithm.</description>
+    </item>
+    <item>
+      <title>Soft Robotics Pneumatic Control</title>
+      <link>http://localhost:1313/projects/soft-robotics-pneumatic-control/</link>
+      <pubDate>Mon, 24 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/soft-robotics-pneumatic-control/</guid>
+      <description>Implemented closed-loop pneumatic pressure control for a soft robotics gripper using a Teensy microcontroller, PID tuning, and a ROS 2 interface over CAN bus.</description>
+    </item>
+    <item>
+      <title>Project Pie (AI Career Navigation Tool)</title>
+      <link>http://localhost:1313/projects/project-pie/</link>
+      <pubDate>Wed, 05 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/project-pie/</guid>
+      <description>Hackathon project: an AI-powered career navigation tool that maps skill gaps and suggests learning paths, built with a Flask backend and React frontend.</description>
+    </item>
+    <item>
+      <title>Comprankle (Wearable Ankle Rehabilitation Device)</title>
+      <link>http://localhost:1313/projects/comprankle/</link>
+      <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/comprankle/</guid>
+      <description>Designed and built a wearable ankle rehabilitation device that tracks range-of-motion with an IMU and provides vibrotactile feedback to guide recovery exercises.</description>
+    </item>
+  </channel>
+</rss>

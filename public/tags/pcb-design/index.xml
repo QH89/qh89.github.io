@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PCB Design on Hui Qiao — Portfolio</title>
+    <link>http://localhost:1313/tags/pcb-design/</link>
+    <description>Recent content in PCB Design on Hui Qiao — Portfolio</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 01 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/pcb-design/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Custom Drone Flight Controller PCB</title>
+      <link>http://localhost:1313/projects/drone-flight-controller/</link>
+      <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/drone-flight-controller/</guid>
+      <description>Designed a custom 4-layer flight controller PCB around the STM32F405, covering IMU routing, ESC headers, power regulation, and DFM review.</description>
+    </item>
+  </channel>
+</rss>

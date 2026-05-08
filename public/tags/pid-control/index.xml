@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>PID Control on Hui Qiao — Portfolio</title>
+    <link>http://localhost:1313/tags/pid-control/</link>
+    <description>Recent content in PID Control on Hui Qiao — Portfolio</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 01 Sep 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/pid-control/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Soft Robotics Pneumatic Control</title>
+      <link>http://localhost:1313/projects/soft-robotics-pneumatic-control/</link>
+      <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/soft-robotics-pneumatic-control/</guid>
+      <description>Implemented closed-loop pneumatic pressure control for a soft robotics gripper using a Teensy microcontroller, PID tuning, and a ROS 2 interface over CAN bus.</description>
+    </item>
+  </channel>
+</rss>

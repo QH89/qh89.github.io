@@ -1,4 +1,21 @@
 baseURL = 'https://qh89.github.io/'
-locale = 'en-us'
-title = 'Fun Weekly Blog'
+languageCode = 'en-us'
+title = 'Hui Qiao — Portfolio'
 theme = 'PaperMod'
+
+[params]
+  mainSections = ["projects"]
+
+  [params.homeInfoParams]
+    Title = "Hui Qiao"
+    Content = "Electrical engineer and builder. Here are some things I've made."
+
+[[menu.main]]
+  name = "Projects"
+  url = "/"
+  weight = 10
+
+[[menu.main]]
+  name = "Blog"
+  url = "/posts/"
+  weight = 20
