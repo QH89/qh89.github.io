@@ -12,7 +12,7 @@ theme = 'PaperMod'
   [params.bio]
     name = "Hui (Sally) Qiao"
     initials = "HQ"
-    # photo = "/images/avatar.jpg"   # drop a square photo in static/images/ and uncomment
+    photo = "/images/avatar.jpg"
     roles = [
       "**NYU Tandon ECE ’27**",
       "Now: Robot car hardware, NYU GRAIL",
