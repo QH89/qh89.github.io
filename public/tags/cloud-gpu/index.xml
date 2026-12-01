@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cloud GPU on Hui Qiao — Portfolio</title>
+    <link>http://localhost:1313/tags/cloud-gpu/</link>
+    <description>Recent content in Cloud GPU on Hui Qiao — Portfolio</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 06 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/cloud-gpu/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Easter Egg: TD-MPC2 Walker</title>
+      <link>http://localhost:1313/projects/td-mpc2-walker/</link>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/td-mpc2-walker/</guid>
+      <description>Ran the released walker-walk checkpoint of TD-MPC2 on a cloud GPU for 10 episodes and reproduced the repo&amp;rsquo;s 982.9 return.</description>
+    </item>
+  </channel>
+</rss>

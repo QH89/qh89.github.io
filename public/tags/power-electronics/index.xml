@@ -6,14 +6,14 @@
     <description>Recent content in Power Electronics on Hui Qiao — Portfolio</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 07 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/power-electronics/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Robomaster Supercapacitor Power Management</title>
-      <link>http://localhost:1313/projects/robomaster-supercapacitor/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/robomaster-supercapacitor/</guid>
-      <description>Developed firmware for a supercapacitor power management board on a Robomaster competition robot, using FreeRTOS for task scheduling and FDCAN for inter-board communication.</description>
+      <title>Supercap Controller Firmware</title>
+      <link>http://localhost:1313/projects/robomaster-supercap/</link>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/robomaster-supercap/</guid>
+      <description>Firmware and bring-up for a supercapacitor board that gives a competition robot burst power.</description>
     </item>
   </channel>
 </rss>

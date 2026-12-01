@@ -4,18 +4,32 @@ title = 'Hui Qiao — Portfolio'
 theme = 'PaperMod'
 
 [params]
+  defaultTheme = "dark"
+  disableThemeToggle = true
   mainSections = ["projects"]
 
-  [params.homeInfoParams]
-    Title = "Hui Qiao"
-    Content = "Electrical engineer and builder. Here are some things I've made."
+  # Landing page bio block (layouts/index.html)
+  [params.bio]
+    name = "Hui (Sally) Qiao"
+    initials = "HQ"
+    # photo = "/images/avatar.jpg"   # drop a square photo in static/images/ and uncomment
+    roles = [
+      "**NYU Tandon ECE ’27**",
+      "Now: Robot car hardware, NYU GRAIL",
+      "Prev: Robotics software intern, Knightscope",
+    ]
+    intro = "I'm an electrical and computer engineering student at NYU Tandon, graduating in May 2027. I work where robot software meets the hardware it runs on: power, sensors, firmware, and the faults that only show up on a real machine. I like tracing a problem down to the board, the battery, or the mount, then fixing it so the system runs again. Right now I keep a small fleet of robot cars running for learned-model research. Outside the lab, I go birding, draw, and fold origami."
+    links = [
+      { name = "GitHub", url = "https://github.com/QH89" },
+      { name = "Art", url = "/art/" },
+    ]
 
 [[menu.main]]
-  name = "Projects"
+  name = "Works"
   url = "/"
   weight = 10
 
 [[menu.main]]
-  name = "Blog"
-  url = "/posts/"
+  name = "Art"
+  url = "/art/"
   weight = 20

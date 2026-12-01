@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Hardware Debugging on Hui Qiao — Portfolio</title>
+    <link>http://localhost:1313/tags/hardware-debugging/</link>
+    <description>Recent content in Hardware Debugging on Hui Qiao — Portfolio</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/hardware-debugging/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>MuSHR Fleet Bring-Up</title>
+      <link>http://localhost:1313/projects/mushr/</link>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/mushr/</guid>
+      <description>Turning four idle robot cars into a working fleet for world-model research.</description>
+    </item>
+  </channel>
+</rss>

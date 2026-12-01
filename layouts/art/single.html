@@ -1,0 +1,21 @@
+{{- define "main" }}
+<article class="aa-work">
+  <h1 class="aa-work-title">{{ .Title | upper }}</h1>
+  {{- with .Params.category }}<p class="aa-work-sub">{{ . }}</p>{{ end }}
+  {{- with .Resources.Get .Params.image }}
+  {{- $img := .Resize "1600x webp q85" }}
+  <figure class="art-figure"><img src="{{ $img.RelPermalink }}" alt="{{ $.Title }}"></figure>
+  {{- end }}
+  {{- if .Params.essay }}
+  <div class="aa-work-body art-essay">{{ .Content }}</div>
+  {{- else }}
+  <div class="art-caption">{{ .Content }}</div>
+  {{- end }}
+  {{- $pages := (where site.RegularPages "Section" "art").ByWeight }}
+  <nav class="aa-prevnext">
+    {{- with $pages.Prev . }}<a href="{{ .RelPermalink }}">PREV</a>{{ else }}<span>PREV</span>{{ end }}
+    <span> / </span>
+    {{- with $pages.Next . }}<a href="{{ .RelPermalink }}">NEXT</a>{{ else }}<span>NEXT</span>{{ end }}
+  </nav>
+</article>
+{{- end }}

@@ -6,21 +6,63 @@
     <description>Recent content in Projects on Hui Qiao — Portfolio</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 05 May 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ROS 2 Migration at Knightscope</title>
+      <link>http://localhost:1313/projects/knightscope-internship/</link>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/knightscope-internship/</guid>
+      <description>Moving a production patrol robot&amp;rsquo;s navigation stack from ROS 1 to ROS 2.</description>
+    </item>
+    <item>
+      <title>Supercap Controller Firmware</title>
+      <link>http://localhost:1313/projects/robomaster-supercap/</link>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/robomaster-supercap/</guid>
+      <description>Firmware and bring-up for a supercapacitor board that gives a competition robot burst power.</description>
+    </item>
+    <item>
+      <title>MuSHR Fleet Bring-Up</title>
+      <link>http://localhost:1313/projects/mushr/</link>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/mushr/</guid>
+      <description>Turning four idle robot cars into a working fleet for world-model research.</description>
+    </item>
+    <item>
+      <title>Soft Finger Pressure Control</title>
+      <link>http://localhost:1313/projects/fams/</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/fams/</guid>
+      <description>Closed-loop pressure control for a pneumatic soft robotic finger.</description>
+    </item>
+    <item>
+      <title>Comprankle</title>
+      <link>http://localhost:1313/projects/comprankle/</link>
+      <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/comprankle/</guid>
+      <description>An ankle wrap that applies pressure and cooling to ease swelling.</description>
+    </item>
+    <item>
+      <title>Gesture Lock</title>
+      <link>http://localhost:1313/projects/seven-segment-gesture-lock/</link>
+      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/seven-segment-gesture-lock/</guid>
+      <description>A lock you open by repeating a sequence of hand gestures.</description>
+    </item>
+    <item>
+      <title>Easter Egg: TD-MPC2 Walker</title>
+      <link>http://localhost:1313/projects/td-mpc2-walker/</link>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/td-mpc2-walker/</guid>
+      <description>Ran the released walker-walk checkpoint of TD-MPC2 on a cloud GPU for 10 episodes and reproduced the repo&amp;rsquo;s 982.9 return.</description>
+    </item>
     <item>
       <title>Custom Drone Flight Controller PCB</title>
       <link>http://localhost:1313/projects/drone-flight-controller/</link>
       <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/drone-flight-controller/</guid>
       <description>Designed a custom 4-layer flight controller PCB around the STM32F405, covering IMU routing, ESC headers, power regulation, and DFM review.</description>
-    </item>
-    <item>
-      <title>Seven-Segment Gesture Lock</title>
-      <link>http://localhost:1313/projects/seven-segment-gesture-lock/</link>
-      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/seven-segment-gesture-lock/</guid>
-      <description>Built a gesture-based combination lock using an LIS3DH accelerometer over SPI, with a seven-segment display for feedback and a custom gesture recognition algorithm.</description>
     </item>
     <item>
       <title>Soft Robotics Pneumatic Control</title>
@@ -35,13 +77,6 @@
       <pubDate>Wed, 05 Feb 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/project-pie/</guid>
       <description>Hackathon project: an AI-powered career navigation tool that maps skill gaps and suggests learning paths, built with a Flask backend and React frontend.</description>
-    </item>
-    <item>
-      <title>Comprankle (Wearable Ankle Rehabilitation Device)</title>
-      <link>http://localhost:1313/projects/comprankle/</link>
-      <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/comprankle/</guid>
-      <description>Designed and built a wearable ankle rehabilitation device that tracks range-of-motion with an IMU and provides vibrotactile feedback to guide recovery exercises.</description>
     </item>
   </channel>
 </rss>

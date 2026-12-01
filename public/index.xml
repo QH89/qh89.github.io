@@ -6,52 +6,183 @@
     <description>Recent content on Hui Qiao — Portfolio</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 05 May 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ROS 2 Migration at Knightscope</title>
+      <link>http://localhost:1313/projects/knightscope-internship/</link>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/knightscope-internship/</guid>
+      <description>Moving a production patrol robot&amp;rsquo;s navigation stack from ROS 1 to ROS 2.</description>
+    </item>
+    <item>
+      <title>Studio Reflection</title>
+      <link>http://localhost:1313/art/studio-reflection/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/studio-reflection/</guid>
+      <description>&lt;p&gt;This is a photo of me attempting some performance art.&lt;/p&gt;
+&lt;p&gt;The story: I bought two rush tickets to the ballet for me and a friend, but my friend ghosted me, so I tried to find someone else to go with. I asked eight friends. None of them had time, or wanted to watch ballet with me. So I took the opportunity to find someone on the street or on campus to watch ballet with me within 90 minutes, and to treat it as a kind of performance art. I wanted to try being out on the street and doing things, the way Crackhead Barney uses NYC as a studio.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Supercap Controller Firmware</title>
+      <link>http://localhost:1313/projects/robomaster-supercap/</link>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/robomaster-supercap/</guid>
+      <description>Firmware and bring-up for a supercapacitor board that gives a competition robot burst power.</description>
+    </item>
+    <item>
+      <title>Hide and Seek</title>
+      <link>http://localhost:1313/art/hide-and-seek/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/hide-and-seek/</guid>
+      <description>&lt;p&gt;Colored pencil.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>MuSHR Fleet Bring-Up</title>
+      <link>http://localhost:1313/projects/mushr/</link>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/mushr/</guid>
+      <description>Turning four idle robot cars into a working fleet for world-model research.</description>
+    </item>
+    <item>
+      <title>Blue Bird</title>
+      <link>http://localhost:1313/art/origami-blue-bird/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/origami-blue-bird/</guid>
+      <description>&lt;p&gt;Folded paper.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Soft Finger Pressure Control</title>
+      <link>http://localhost:1313/projects/fams/</link>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/fams/</guid>
+      <description>Closed-loop pressure control for a pneumatic soft robotic finger.</description>
+    </item>
+    <item>
+      <title>Cedar Waxwing</title>
+      <link>http://localhost:1313/art/cedar-waxwing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/cedar-waxwing/</guid>
+      <description>&lt;p&gt;A very social bird with a cute eye cap.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Comprankle</title>
+      <link>http://localhost:1313/projects/comprankle/</link>
+      <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/comprankle/</guid>
+      <description>An ankle wrap that applies pressure and cooling to ease swelling.</description>
+    </item>
+    <item>
+      <title>Still Life</title>
+      <link>http://localhost:1313/art/still-life/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/still-life/</guid>
+      <description>&lt;p&gt;Charcoal still life.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Gesture Lock</title>
+      <link>http://localhost:1313/projects/seven-segment-gesture-lock/</link>
+      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/seven-segment-gesture-lock/</guid>
+      <description>A lock you open by repeating a sequence of hand gestures.</description>
+    </item>
+    <item>
+      <title>Unicorn</title>
+      <link>http://localhost:1313/art/origami-unicorn/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/origami-unicorn/</guid>
+      <description>&lt;p&gt;Folded paper.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Hooded Warbler</title>
+      <link>http://localhost:1313/art/hooded-warbler/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/hooded-warbler/</guid>
+      <description>&lt;p&gt;Spotted in the park while looking for an indigo bunting.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Owl</title>
+      <link>http://localhost:1313/art/origami-owl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/origami-owl/</guid>
+      <description>&lt;p&gt;Folded paper.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Horse</title>
+      <link>http://localhost:1313/art/origami-horse/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/origami-horse/</guid>
+      <description>&lt;p&gt;Folded paper.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>House Finch</title>
+      <link>http://localhost:1313/art/house-finch/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/house-finch/</guid>
+      <description>&lt;p&gt;Sings by the door of 1 MetroTech every spring and fall.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Golden Bird</title>
+      <link>http://localhost:1313/art/origami-golden-bird/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/origami-golden-bird/</guid>
+      <description>&lt;p&gt;Folded paper.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Deer</title>
+      <link>http://localhost:1313/art/origami-deer/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/origami-deer/</guid>
+      <description>&lt;p&gt;Folded paper.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Burrowing Owl</title>
+      <link>http://localhost:1313/art/burrowing-owl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/burrowing-owl/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tody</title>
+      <link>http://localhost:1313/art/tody/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/tody/</guid>
+      <description>&lt;p&gt;Dominican Republic.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Ashy-faced Owl</title>
+      <link>http://localhost:1313/art/ashy-faced-owl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/ashy-faced-owl/</guid>
+      <description>&lt;p&gt;Dominican Republic.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Barred Owl</title>
+      <link>http://localhost:1313/art/barred-owl/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/barred-owl/</guid>
+      <description>&lt;p&gt;Central Park, New York.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Quail-Dove</title>
+      <link>http://localhost:1313/art/quail-dove/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/art/quail-dove/</guid>
+      <description>&lt;p&gt;Dominican Republic.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Easter Egg: TD-MPC2 Walker</title>
+      <link>http://localhost:1313/projects/td-mpc2-walker/</link>
+      <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/td-mpc2-walker/</guid>
+      <description>Ran the released walker-walk checkpoint of TD-MPC2 on a cloud GPU for 10 episodes and reproduced the repo&amp;rsquo;s 982.9 return.</description>
+    </item>
     <item>
       <title>Custom Drone Flight Controller PCB</title>
       <link>http://localhost:1313/projects/drone-flight-controller/</link>
       <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/drone-flight-controller/</guid>
       <description>Designed a custom 4-layer flight controller PCB around the STM32F405, covering IMU routing, ESC headers, power regulation, and DFM review.</description>
-    </item>
-    <item>
-      <title>Seven-Segment Gesture Lock</title>
-      <link>http://localhost:1313/projects/seven-segment-gesture-lock/</link>
-      <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/seven-segment-gesture-lock/</guid>
-      <description>Built a gesture-based combination lock using an LIS3DH accelerometer over SPI, with a seven-segment display for feedback and a custom gesture recognition algorithm.</description>
-    </item>
-    <item>
-      <title>ESPS3</title>
-      <link>http://localhost:1313/posts/esps3/</link>
-      <pubDate>Wed, 22 Apr 2026 21:47:03 -0400</pubDate>
-      <guid>http://localhost:1313/posts/esps3/</guid>
-      <description>&lt;p&gt;I totally forgot to update the blog.&lt;/p&gt;
-&lt;p&gt;Last weekend I talked with my friend who is doing bio research about what device they are using for monitoring wildlife sounds. I found that the most commonly used device was AudioMoth, and what could make it better is to
-a. make it to separate the sound of birds from the background noise of new york city and
-b. make it transfer data via wifi since it&amp;rsquo;s currently using a SD card.
-So, I figure it&amp;rsquo;s gonna be a nice project idea.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Lab Checkout System With Whatever Found in Lab on Saturaday</title>
-      <link>http://localhost:1313/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/</link>
-      <pubDate>Sat, 11 Apr 2026 18:02:49 -0400</pubDate>
-      <guid>http://localhost:1313/posts/lab-checkout-system-with-whatever-found-in-lab-on-saturaday/</guid>
-      <description>&lt;p&gt;So yesterday I was talking with my teammate and he said I could try make a lab checkout system to help tracking who took the hard ware. It&amp;rsquo;s pretty clear that we need a. a sheet to keep track of who have what now b. some sort of physical lock that at least give people some motivation to use the system.&lt;/p&gt;
-&lt;p&gt;Anyway so I draw a diagram with relay and 12V solenoid lock and adapter and raspberrypi and bar code scanner, and it takes like 50 dollars probably. And my teammate said, you know what we don&amp;rsquo;t have budget now, try be creative. I thought that would be a fun challenge for my Saturday, since I finished the homework early.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>First Post</title>
-      <link>http://localhost:1313/posts/first-post/</link>
-      <pubDate>Wed, 08 Apr 2026 21:54:10 -0400</pubDate>
-      <guid>http://localhost:1313/posts/first-post/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;First post of the blog&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The purpose of the blog is to share what I do every week and motivate myself to actually make some progress. Hopefully I&amp;rsquo;ll remember to continue to write. And hopefully I can write better as I go. Finger crossed.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Bird of this week&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;All the post will be attached with a cute bird photo. The cute bird photo of this one is&amp;hellip;
-&lt;strong&gt;cedar waxwing!&lt;/strong&gt;
-a very social bird with a cute eye cap!&lt;/p&gt;</description>
     </item>
     <item>
       <title>Soft Robotics Pneumatic Control</title>
@@ -66,13 +197,6 @@ a very social bird with a cute eye cap!&lt;/p&gt;</description>
       <pubDate>Wed, 05 Feb 2025 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/project-pie/</guid>
       <description>Hackathon project: an AI-powered career navigation tool that maps skill gaps and suggests learning paths, built with a Flask backend and React frontend.</description>
-    </item>
-    <item>
-      <title>Comprankle (Wearable Ankle Rehabilitation Device)</title>
-      <link>http://localhost:1313/projects/comprankle/</link>
-      <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/comprankle/</guid>
-      <description>Designed and built a wearable ankle rehabilitation device that tracks range-of-motion with an IMU and provides vibrotactile feedback to guide recovery exercises.</description>
     </item>
   </channel>
 </rss>

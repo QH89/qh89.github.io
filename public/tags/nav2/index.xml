@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Nav2 on Hui Qiao — Portfolio</title>
+    <link>http://localhost:1313/tags/nav2/</link>
+    <description>Recent content in Nav2 on Hui Qiao — Portfolio</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 08 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/nav2/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ROS 2 Migration at Knightscope</title>
+      <link>http://localhost:1313/projects/knightscope-internship/</link>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/knightscope-internship/</guid>
+      <description>Moving a production patrol robot&amp;rsquo;s navigation stack from ROS 1 to ROS 2.</description>
+    </item>
+  </channel>
+</rss>

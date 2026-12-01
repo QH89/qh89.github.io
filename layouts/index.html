@@ -1,0 +1,64 @@
+{{- define "main" }}
+{{- $bio := site.Params.bio }}
+<section class="bio" aria-label="About">
+  <div class="bio-left">
+    {{- with $bio.photo }}
+    <img class="bio-photo" src="{{ . | relURL }}" alt="{{ $bio.name }}">
+    {{- else }}
+    <div class="bio-photo bio-photo--placeholder" aria-hidden="true">{{ $bio.initials | default "ME" }}</div>
+    {{- end }}
+    <ul class="bio-roles">
+      {{- range $bio.roles }}<li>{{ . | markdownify }}</li>{{ end }}
+    </ul>
+  </div>
+  <div class="bio-right">
+    <div class="bio-intro" id="bio-intro">{{ $bio.intro | markdownify }}</div>
+    <button class="bio-more" type="button" aria-expanded="false" aria-controls="bio-intro" onclick="var o=document.getElementById('bio-intro').classList.toggle('open');this.setAttribute('aria-expanded',o);this.textContent=o?'LESS':'MORE';">MORE</button>
+    {{- with $bio.links }}
+    <p class="bio-links">{{ range $i, $l := . }}{{ if $i }} / {{ end }}<a href="{{ $l.url }}">{{ $l.name | upper }}</a>{{ end }}</p>
+    {{- end }}
+  </div>
+</section>
+
+{{- $projects := where site.RegularPages "Section" "projects" }}
+{{- $featured := where $projects "Params.featured" true }}
+<section class="work-grid" aria-label="Selected work">
+  {{- range $featured }}
+  {{- $p := . }}
+  {{- if .Params.comingSoon }}
+  <figure class="work-card work-card--soon">
+    <div class="work-media"><span>MATERIALS COMING SOON</span></div>
+    <figcaption><span class="work-title">{{ .Title | upper }}</span>{{ with .Params.short }}<span class="work-sub">{{ . }}</span>{{ end }}</figcaption>
+  </figure>
+  {{- else }}
+  <figure class="work-card">
+    <a href="{{ .RelPermalink }}">
+      <div class="work-media">
+        {{- with .Params.thumb }}{{ with $p.Resources.Get . }}
+          {{- $img := .Fill (printf "800x800 %s webp q80" ($p.Params.thumbAnchor | default "Smart")) }}
+          {{- with $p.Params.loop }}{{ with $p.Resources.Get . }}
+          <video src="{{ .RelPermalink }}" poster="{{ $img.RelPermalink }}" autoplay muted loop playsinline preload="metadata"></video>
+          {{- end }}{{ else }}
+          <img src="{{ $img.RelPermalink }}" alt="{{ $p.Title }}" loading="lazy">
+          {{- end }}
+        {{- end }}{{ end }}
+      </div>
+      <figcaption><span class="work-title">{{ .Title | upper }}</span>{{ with .Params.short }}<span class="work-sub">{{ . }}</span>{{ end }}</figcaption>
+    </a>
+  </figure>
+  {{- end }}
+  {{- end }}
+</section>
+
+{{- $others := where $projects "Params.featured" "!=" true }}
+{{- with $others }}
+<section class="work-index" aria-label="Other projects">
+  <h2>OTHER PROJECTS</h2>
+  <ul>
+    {{- range . }}
+    <li><a href="{{ .RelPermalink }}"><span class="work-title">{{ .Title | upper }}</span><span class="work-year">{{ .Date.Format "2006" }}</span></a></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{- end }}

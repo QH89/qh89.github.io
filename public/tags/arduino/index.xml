@@ -9,11 +9,11 @@
     <lastBuildDate>Thu, 02 May 2024 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/arduino/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Comprankle (Wearable Ankle Rehabilitation Device)</title>
+      <title>Comprankle</title>
       <link>http://localhost:1313/projects/comprankle/</link>
       <pubDate>Thu, 02 May 2024 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/projects/comprankle/</guid>
-      <description>Designed and built a wearable ankle rehabilitation device that tracks range-of-motion with an IMU and provides vibrotactile feedback to guide recovery exercises.</description>
+      <description>An ankle wrap that applies pressure and cooling to ease swelling.</description>
     </item>
   </channel>
 </rss>

@@ -1,13 +1,20 @@
 ---
-title: Seven-Segment Gesture Lock
+title: Gesture Lock
 date: 2026-05-05
+weight: 6
+featured: true
+short: A lock you open by repeating a sequence of hand gestures.
+role: I handled integration and the UX logic, and fine-tuned the filter that detects motion spikes.
+summary: A lock you open by repeating a sequence of hand gestures.
 tags:
   - LIS3DH
   - SPI
-summary: Built a gesture-based combination lock using an LIS3DH accelerometer over SPI, with a seven-segment display for feedback and a custom gesture recognition algorithm.
+  - Embedded
+thumb: board.jpg
 ---
-Video Demo(70seconds):
-{{< youtube MRTwdHzoTLY >}}
-(https://youtube.com/shorts/MRTwdHzoTLY)
 
-![Gesture Lock User Manual](UserManual.jpg)
+A combination lock that records a sequence of motion gestures with an LIS3DH accelerometer and unlocks only when the same sequence is repeated.
+
+{{< short MRTwdHzoTLY "Demo" >}}
+
+![User manual](UserManual.jpg)

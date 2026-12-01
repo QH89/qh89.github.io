@@ -6,14 +6,14 @@
     <description>Recent content in ROS 2 on Hui Qiao — Portfolio</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 01 Sep 2025 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 08 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/ros-2/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Soft Robotics Pneumatic Control</title>
-      <link>http://localhost:1313/projects/soft-robotics-pneumatic-control/</link>
-      <pubDate>Mon, 01 Sep 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/projects/soft-robotics-pneumatic-control/</guid>
-      <description>Implemented closed-loop pneumatic pressure control for a soft robotics gripper using a Teensy microcontroller, PID tuning, and a ROS 2 interface over CAN bus.</description>
+      <title>ROS 2 Migration at Knightscope</title>
+      <link>http://localhost:1313/projects/knightscope-internship/</link>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/projects/knightscope-internship/</guid>
+      <description>Moving a production patrol robot&amp;rsquo;s navigation stack from ROS 1 to ROS 2.</description>
     </item>
   </channel>
 </rss>

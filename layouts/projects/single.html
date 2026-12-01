@@ -1,0 +1,17 @@
+{{- define "main" }}
+<article class="aa-work">
+  <h1 class="aa-work-title">{{ .Title | upper }}</h1>
+  {{- with .Params.short }}<p class="aa-work-sub">{{ . }}</p>{{ end }}
+  {{- with .Params.role }}<p class="aa-work-role">{{ . }}</p>{{ end }}
+  <div class="aa-work-body">
+    {{ .Content }}
+  </div>
+  {{- with .Params.tags }}<p class="aa-work-tags">{{ delimit . " · " }}</p>{{ end }}
+  {{- $pages := where (where site.RegularPages "Section" "projects") "Params.comingSoon" "!=" true }}
+  <nav class="aa-prevnext">
+    {{- with $pages.Prev . }}<a href="{{ .RelPermalink }}">PREV</a>{{ else }}<span>PREV</span>{{ end }}
+    <span> / </span>
+    {{- with $pages.Next . }}<a href="{{ .RelPermalink }}">NEXT</a>{{ else }}<span>NEXT</span>{{ end }}
+  </nav>
+</article>
+{{- end }}

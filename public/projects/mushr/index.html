@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>MuSHR Fleet Bring-Up | Hui Qiao — Portfolio</title>
+<meta name="keywords" content="Jetson Nano, ROS, Hardware Debugging, Power">
+<meta name="description" content="Turning four idle robot cars into a working fleet for world-model research.">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/projects/mushr/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.58ff28c3521373f9d0af0162adcb7d5d5423cc9bd188ae3367ca2d2f01960666.css" integrity="sha256-WP8ow1ITc/nQrwFirct9XVQjzJvRiK4zZ8otLwGWBmY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/projects/mushr/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+</head>
+<body class="aa" id="top">
+  <nav class="aa-nav" aria-label="Main">
+    <a class="aa-nav-name" href="/">HUI (SALLY) QIAO</a>
+    <ul>
+      <li><a href="/" class="active" aria-current="page">WORKS</a></li>
+      <li><a href="/art/">ART</a></li>
+    </ul>
+  </nav>
+  <main class="aa-main">
+<article class="aa-work">
+  <h1 class="aa-work-title">MUSHR FLEET BRING-UP</h1><p class="aa-work-sub">Turning four idle robot cars into a working fleet for world-model research.</p><p class="aa-work-role">I own the hardware for four 1/10-scale MuSHR cars in a learned world-model project at NYU GRAIL.</p>
+  <div class="aa-work-body">
+    <p>The cars had been sitting unused in the lab with no documentation. I identified them as modified MuSHR platforms, flashed JetPack, installed the MuSHR stack, and checked the VESC configuration. I wrote my own controller teleop with a dead-man switch and one-button recording of video, commands, and rosbags, then cloned the setup to four cars. To find hardware faults, I swapped one unknown part at a time onto a known-working car, which isolated a failed servo, a loose VESC connection, and a Nano that would not power on. When the Nano kept shutting down, I logged its INA3221 power monitor alongside VESC battery telemetry and traced it to battery voltage sag under load. I also designed an iPhone mount from the original MuSHR CAD files for data collection.</p>
+<figure class="aa-media">
+  <video src="/projects/mushr/fpv.mp4" autoplay muted loop playsinline controls></video><figcaption>First-person view from the car</figcaption>
+</figure>
+<p><img src="robot.jpg" alt="The car" loading="lazy"><span class="aa-cap">The car</span>
+</p>
+
+  </div><p class="aa-work-tags">Jetson Nano · ROS · Hardware Debugging · Power</p>
+  <nav class="aa-prevnext"><a href="/projects/fams/">PREV</a>
+    <span> / </span><a href="/projects/robomaster-supercap/">NEXT</a>
+  </nav>
+</article>
+  </main>
+</body>
+</html>

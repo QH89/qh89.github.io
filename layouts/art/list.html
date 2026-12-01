@@ -1,0 +1,34 @@
+{{- define "main" }}
+<div class="art">
+  {{- $cats := slice "Performance" "Drawing" "Origami" "Birds" }}
+  <nav class="art-filter" aria-label="Filter by medium">
+    <button type="button" class="active" data-cat="all">ALL</button>
+    {{- range $cats }}<button type="button" data-cat="{{ . | urlize }}">{{ . | upper }}</button>{{ end }}
+  </nav>
+  <div class="work-grid art-grid">
+    {{- range .Pages.ByWeight }}
+    {{- $p := . }}
+    <figure class="work-card" data-cat="{{ .Params.category | urlize }}">
+      <a href="{{ .RelPermalink }}">
+        <div class="work-media">
+          {{- with $p.Resources.Get $p.Params.image }}
+          {{- $img := .Fill (printf "800x800 %s webp q80" ($p.Params.anchor | default "Smart")) }}
+          <img src="{{ $img.RelPermalink }}" alt="{{ $p.Title }}" loading="lazy">
+          {{- end }}
+        </div>
+        <figcaption><span class="work-title">{{ .Title | upper }}</span><span class="work-sub">{{ .Params.category }}</span></figcaption>
+      </a>
+    </figure>
+    {{- end }}
+  </div>
+</div>
+<script>
+document.querySelectorAll('.art-filter button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var c = b.dataset.cat;
+    document.querySelectorAll('.art-filter button').forEach(function (x) { x.classList.toggle('active', x === b); });
+    document.querySelectorAll('.art-grid .work-card').forEach(function (f) { f.hidden = !(c === 'all' || f.dataset.cat === c); });
+  });
+});
+</script>
+{{- end }}

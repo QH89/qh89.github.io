@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="noindex, nofollow">
+<title>ROS 2 Migration at Knightscope | Hui Qiao — Portfolio</title>
+<meta name="keywords" content="ROS 2, Nav2, C&#43;&#43;, LiDAR">
+<meta name="description" content="Moving a production patrol robot&rsquo;s navigation stack from ROS 1 to ROS 2.">
+<meta name="author" content="">
+<link rel="canonical" href="http://localhost:1313/projects/knightscope-internship/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.58ff28c3521373f9d0af0162adcb7d5d5423cc9bd188ae3367ca2d2f01960666.css" integrity="sha256-WP8ow1ITc/nQrwFirct9XVQjzJvRiK4zZ8otLwGWBmY=" rel="preload stylesheet" as="style">
+<link rel="icon" href="http://localhost:1313/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="http://localhost:1313/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="http://localhost:1313/favicon-32x32.png">
+<link rel="apple-touch-icon" href="http://localhost:1313/apple-touch-icon.png">
+<link rel="mask-icon" href="http://localhost:1313/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/projects/knightscope-internship/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+</noscript><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+
+</head>
+<body class="aa" id="top">
+  <nav class="aa-nav" aria-label="Main">
+    <a class="aa-nav-name" href="/">HUI (SALLY) QIAO</a>
+    <ul>
+      <li><a href="/" class="active" aria-current="page">WORKS</a></li>
+      <li><a href="/art/">ART</a></li>
+    </ul>
+  </nav>
+  <main class="aa-main">
+<article class="aa-work">
+  <h1 class="aa-work-title">ROS 2 MIGRATION AT KNIGHTSCOPE</h1><p class="aa-work-sub">Moving a production patrol robot&#39;s navigation stack from ROS 1 to ROS 2.</p><p class="aa-work-role">I migrated the C&#43;&#43; navigation stack (Nav2) and tested the migrated FastSLAM-based localization on real robots.</p>
+  <div class="aa-work-body">
+    <p>Knightscope&rsquo;s K5 security robot was moving its software from ROS 1 to ROS 2. I migrated the C++ navigation stack to Nav2, owned the Velodyne 3D LiDAR pipeline, and tested the migrated localization on real robots. After the migration, LiDAR processing had slowed down; I traced the regression stage by stage and brought it from 82 ms to 27 ms with a multithreaded composable container. In testing, the robot zigzagged, and I traced it to an encoder conversion factor lost in the migration. I also noticed a thin line of points that made the robot detour around obstacles that were not there. The 2D LiDAR at the bottom was mounted tilted and partially saw the ground, so I specified a filter for that distance and angle. I also ported IMU and RTK-GNSS drivers and set up CI with unit tests.</p>
+<figure class="aa-media">
+  <video src="/projects/knightscope-internship/loop.mp4" autoplay muted loop playsinline controls></video><figcaption>Patrol test in the parking lot</figcaption>
+</figure>
+<p><img src="robot.jpg" alt="The robot" loading="lazy"><span class="aa-cap">The robot</span>
+</p>
+<p><img src="mapping.jpg" alt="Mapping and LiDAR visualization" loading="lazy"><span class="aa-cap">Mapping and LiDAR visualization</span>
+</p>
+
+  </div><p class="aa-work-tags">ROS 2 · Nav2 · C&#43;&#43; · LiDAR</p>
+  <nav class="aa-prevnext"><a href="/projects/robomaster-supercap/">PREV</a>
+    <span> / </span><span>NEXT</span>
+  </nav>
+</article>
+  </main>
+</body>
+</html>

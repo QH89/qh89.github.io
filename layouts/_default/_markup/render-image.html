@@ -1,0 +1,1 @@
+<img src="{{ .Destination | safeURL }}" alt="{{ .Text }}" loading="lazy">{{ if and .Text (eq .Page.Section "projects") }}<span class="aa-cap">{{ .Text }}</span>{{ end }}

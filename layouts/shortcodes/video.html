@@ -1,0 +1,10 @@
+{{- with .Page.Resources.Get (.Get "src") -}}
+<figure class="aa-media">
+  {{- if eq ($.Get "sound") "true" }}
+  <video src="{{ .RelPermalink }}" controls playsinline preload="metadata"></video>
+  {{- else }}
+  <video src="{{ .RelPermalink }}" autoplay muted loop playsinline controls></video>
+  {{- end }}
+  {{- with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- end -}}

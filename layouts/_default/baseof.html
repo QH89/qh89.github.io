@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language }}" data-theme="dark">
+<head>
+  {{- partial "head.html" . }}
+</head>
+<body class="aa{{ if .IsHome }} aa-home{{ end }}" id="top">
+  <nav class="aa-nav" aria-label="Main">
+    <a class="aa-nav-name" href="{{ "/" | relURL }}">{{ site.Params.bio.name | upper }}</a>
+    <ul>
+      {{- $cur := . }}
+      {{- range site.Menus.main }}
+      {{- $active := or (and (eq .URL "/") (or $cur.IsHome (eq $cur.Section "projects"))) (and (ne .URL "/") (hasPrefix $cur.RelPermalink .URL)) }}
+      <li><a href="{{ .URL | relURL }}"{{ if $active }} class="active" aria-current="page"{{ end }}>{{ .Name | upper }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+  <main class="aa-main">
+    {{- block "main" . }}{{ end }}
+  </main>
+</body>
+</html>
