@@ -1,6 +1,6 @@
 {{- define "main" }}
 <div class="art">
-  {{- $cats := slice "Performance" "Drawing" "Origami" "Birds" }}
+  {{- $cats := slice "Performance" "Drawing" "Kirigami" "Origami" "Birds" }}
   <nav class="art-filter" aria-label="Filter by medium">
     <button type="button" class="active" data-cat="all">ALL</button>
     {{- range $cats }}<button type="button" data-cat="{{ . | urlize }}">{{ . | upper }}</button>{{ end }}

@@ -2,7 +2,7 @@
 title: Hide and Seek
 category: Drawing
 image: photo.jpg
-weight: 2
+weight: 4
 ---
 
 Colored pencil.

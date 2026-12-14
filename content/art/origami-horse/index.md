@@ -2,7 +2,7 @@
 title: Horse
 category: Origami
 image: photo.jpg
-weight: 9
+weight: 11
 ---
 
 Designed by [Hideo Komatsu](https://komatsu.origami.jp/gallery/horse.html).

@@ -2,7 +2,7 @@
 title: Still Life
 category: Drawing
 image: photo.jpg
-weight: 5
+weight: 7
 ---
 
 Charcoal still life.

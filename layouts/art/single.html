@@ -6,6 +6,12 @@
   {{- $img := .Resize "1600x webp q85" }}
   <figure class="art-figure"><img src="{{ $img.RelPermalink }}" alt="{{ $.Title }}"></figure>
   {{- end }}
+  {{- range .Params.gallery }}
+  {{- with $.Resources.Get . }}
+  {{- $img := .Resize "1600x webp q85" }}
+  <figure class="art-figure"><img src="{{ $img.RelPermalink }}" alt="{{ $.Title }}" loading="lazy"></figure>
+  {{- end }}
+  {{- end }}
   {{- if .Params.essay }}
   <div class="aa-work-body art-essay">{{ .Content }}</div>
   {{- else }}

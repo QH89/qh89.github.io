@@ -2,7 +2,7 @@
 title: Studio Reflection
 category: Performance
 image: photo.jpg
-weight: 1
+weight: 3
 essay: true
 ---
 

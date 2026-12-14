@@ -2,7 +2,7 @@
 title: Golden Bird
 category: Origami
 image: photo.jpg
-weight: 11
+weight: 13
 ---
 
 Designed by [Satoshi Kamiya](https://www.origamiusa.org/catalog/products/works-satoshi-kamiya-2).
